@@ -1,0 +1,440 @@
+Privacy Policy for Folio
+
+Last Updated:** December 3, 2025
+
+Slash-Dav Technology** ("we," "our," or "us") operates the Folio mobile application (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App.
+
+By using Folio, you agree to the collection and use of information in accordance with this policy.
+
+---
+
+1. Information We Collect
+
+ 1.1 Information You Provide
+
+ Documents and Files:**
+- Documents you create (PDF, Word, Excel)
+- Documents you import from your device
+- Scanned documents from your camera
+- Text content you enter
+
+Storage Location:** All documents are stored locally on your device only. We do not upload, transmit, or store your documents on any server.
+
+1.2 Information Collected Automatically
+
+**Device Information:**
+- Device model and operating system version
+- App version and usage statistics
+- Device identifiers (for advertising purposes only)
+
+**Usage Data:**
+- Features used within the app
+- App crashes and error reports
+- Ad interaction data (views, clicks)
+
+### 1.3 Information We Do NOT Collect
+
+❌ Personal identification information (name, email, phone)
+❌ Account credentials (no login required)
+❌ Document content or file data
+❌ Location data
+❌ Contact information
+❌ Payment information
+
+---
+
+## 2. How We Use Your Information
+
+### 2.1 Core Functionality
+
+We use the information collected to:
+- ✅ Enable document creation, editing, and viewing
+- ✅ Store documents locally on your device
+- ✅ Manage document imports and scans
+- ✅ Provide search and organization features
+- ✅ Share documents with other apps on your device
+
+### 2.2 App Improvement
+
+- ✅ Analyze app usage to improve features
+- ✅ Identify and fix bugs and crashes
+- ✅ Optimize app performance
+- ✅ Develop new features based on usage patterns
+
+### 2.3 Advertising
+
+- ✅ Display relevant advertisements through Google AdMob
+- ✅ Measure ad performance
+- ✅ Frequency capping to prevent ad overload
+
+---
+
+## 3. Permissions Explained
+
+Folio requires the following permissions to function:
+
+### 3.1 Camera Permission
+**Why:** To scan physical documents using your device's camera
+**Usage:** Only activated when you use the "Scan Document" feature
+**Control:** You can deny this permission; scanning features won't work
+
+### 3.2 Storage Permission (READ/WRITE)
+**Why:** To save created documents and import existing files
+**Usage:** 
+- Read: Import documents from your device
+- Write: Save newly created or edited documents
+**Control:** Required for core functionality
+
+### 3.3 Media Access (Android 13+)
+**Why:** To access images and media files for document import
+**Usage:** Only when you select files to import
+**Control:** You can choose which files to grant access to
+
+### 3.4 Internet Permission
+**Why:** To display advertisements and download ad content
+**Usage:** Ad loading and display only
+**Control:** Cannot be disabled as it's required for app monetization
+
+---
+
+## 4. Third-Party Services
+
+### 4.1 Google AdMob
+
+**Purpose:** Display advertisements to support free app distribution
+**Data Collected:**
+- Device advertising ID
+- Ad interaction data (views, clicks)
+- General device information
+
+**Privacy Policy:** https://policies.google.com/privacy
+
+**Control:** 
+- Opt out of personalized ads via device settings
+- Android: Settings → Google → Ads → Opt out of Ads Personalization
+- Ads will still display but will be less relevant
+
+### 4.2 Google Fonts
+
+**Purpose:** Provide beautiful typography
+**Data Collected:** Minimal (font file requests)
+**Privacy Policy:** https://policies.google.com/privacy
+
+### 4.3 Syncfusion
+
+**Purpose:** PDF and Excel viewing functionality
+**Data Collected:** None (runs locally on your device)
+**Usage:** Offline library, no data transmission
+
+---
+
+## 5. Data Storage and Security
+
+### 5.1 Local Storage
+
+**All your documents are stored locally on your device:**
+- ✅ No cloud synchronization
+- ✅ No server uploads
+- ✅ Complete offline functionality
+- ✅ You have full control over your files
+
+**Storage Location:**
+- Android: `/storage/emulated/0/Documents/Folio/`
+- Local app database: `SQLite` (for document metadata only)
+
+### 5.2 Security Measures
+
+**Protection:**
+- ✅ Files are stored in your device's private storage
+- ✅ Standard Android security applies
+- ✅ No network transmission of document content
+- ✅ Encrypted storage (if your device uses encryption)
+
+**Your Responsibility:**
+- 🔒 Keep your device secure with PIN/password/biometric
+- 🔒 Use device encryption if handling sensitive documents
+- 🔒 Regular backups of important documents
+- 🔒 Be cautious when sharing documents with other apps
+
+---
+
+## 6. Data Retention
+
+### 6.1 Documents
+
+**Retention:** 
+- Forever, until you manually delete them
+- Uninstalling the app will delete all app data
+
+**Control:**
+- Delete individual documents within the app
+- Delete all app data via device settings
+- Uninstall the app to remove everything
+
+### 6.2 App Usage Data
+
+**Retention:**
+- Stored locally on device only
+- Cleared when you clear app data
+- Reset when you uninstall the app
+
+---
+
+## 7. Children's Privacy
+
+Folio is suitable for users of all ages. We do not knowingly collect personally identifiable information from children under 13. 
+
+**If a parent or guardian becomes aware that their child has provided us with information without their consent, please contact us, and we will take steps to remove such information.**
+
+---
+
+## 8. Your Rights and Choices
+
+### 8.1 Access and Control
+
+You have complete control over your data:
+- ✅ **View:** All documents visible in the app
+- ✅ **Export:** Share documents with any app
+- ✅ **Delete:** Remove documents individually or in bulk
+- ✅ **Opt-out of Ads:** Disable personalized ads in device settings
+
+### 8.2 Permissions Management
+
+You can manage app permissions:
+- **Android:** Settings → Apps → Folio → Permissions
+- **Revoke anytime:** Camera, Storage, Media access
+
+### 8.3 Data Deletion
+
+To completely remove all data:
+1. **Delete documents:** Remove all files within the app
+2. **Clear app data:** Settings → Apps → Folio → Storage → Clear Data
+3. **Uninstall:** Remove the app completely
+
+---
+
+## 9. Advertising and Analytics
+
+### 9.1 Advertisement Display
+
+**Implementation:**
+- Banner ads on home screen
+- Interstitial ads after completing tasks
+- Frequency capping (max every 5 minutes)
+- Respectful ad placement
+
+**Data Used for Ads:**
+- Device advertising identifier
+- Ad interaction history
+- General device information
+- NO document content or personal data
+
+### 9.2 Ad Personalization
+
+**Opt-Out Options:**
+1. **Android Settings:** 
+   - Go to Settings → Google → Ads
+   - Enable "Opt out of Ads Personalization"
+
+2. **Result:**
+   - Ads will still display (supports free app)
+   - Ads will be less relevant to you
+
+### 9.3 Analytics
+
+We collect anonymous usage analytics to:
+- Understand which features are popular
+- Identify bugs and crashes
+- Improve app performance
+- Plan future features
+
+**Data is aggregated and anonymized.**
+
+---
+
+## 10. International Users
+
+Folio is available worldwide. If you use the app outside Ghana:
+- Your data is still stored locally on your device
+- AdMob may process data according to Google's policies
+- You have the same rights regardless of location
+
+**GDPR Compliance (EU Users):**
+- Right to access your data (available in-app)
+- Right to deletion (clear app data or uninstall)
+- Right to data portability (export/share documents)
+- Right to opt-out of personalized ads
+
+---
+
+## 11. Changes to This Privacy Policy
+
+We may update our Privacy Policy from time to time. Changes will be posted on this page with an updated "Last Updated" date.
+
+**Notification:**
+- Significant changes will be announced in-app
+- Continued use constitutes acceptance of changes
+- Review this policy periodically for updates
+
+**Version History:**
+- v1.0 - December 3, 2025: Initial release
+
+---
+
+## 12. Third-Party Links
+
+Folio may contain links to third-party websites or services (through ads or shared documents). We are not responsible for the privacy practices of these third parties. Please review their privacy policies separately.
+
+---
+
+## 13. Data Sharing
+
+### 13.1 We Do NOT Share Your Documents
+
+❌ We never access, upload, or share your document content
+❌ No server storage or cloud synchronization
+❌ Complete local operation
+
+### 13.2 Limited Data Sharing
+
+We only share:
+- ✅ Device advertising ID with AdMob (for ads)
+- ✅ Anonymous usage statistics (for improvement)
+- ✅ Crash reports (for bug fixing)
+
+**NO personal information or document content is ever shared.**
+
+---
+
+## 14. California Privacy Rights (CCPA)
+
+If you are a California resident, you have additional rights:
+- Right to know what personal information is collected
+- Right to delete personal information
+- Right to opt-out of sale of personal information
+
+**Note:** We do not sell personal information.
+
+---
+
+## 15. Security of Your Documents
+
+### 15.1 Our Security Measures
+
+✅ Local-only storage (no cloud transmission)
+✅ Standard Android security protocols
+✅ No unauthorized access to your files
+✅ Secure file operations
+
+### 15.2 Your Security Measures
+
+🔒 Use device lock (PIN, password, fingerprint)
+🔒 Enable device encryption for sensitive documents
+🔒 Be cautious when sharing documents
+🔒 Keep your device OS updated
+🔒 Use trusted networks
+
+---
+
+## 16. Transparency
+
+### What We Do:
+✅ Store documents locally on your device
+✅ Display ads to support free distribution
+✅ Collect anonymous usage statistics
+✅ Respect your privacy
+
+### What We DON'T Do:
+❌ Access your document content
+❌ Upload files to servers
+❌ Collect personal information
+❌ Share your data with third parties (except AdMob for ads)
+❌ Track your location
+❌ Require account creation
+
+---
+
+## 17. Business Transfers
+
+In the event of a merger, acquisition, or sale of assets, user information may be transferred. We will notify users via email and/or in-app notice before any transfer and provide choices regarding your information.
+
+---
+
+## 18. Legal Compliance
+
+We may disclose your information if required by law or in response to:
+- Valid legal requests by public authorities
+- Protection of our legal rights
+- Investigation of fraud or security issues
+- Protection of user safety
+
+**We will always minimize disclosure and notify users when legally permitted.**
+
+---
+
+## 19. Contact Us
+
+If you have questions, concerns, or requests regarding this Privacy Policy or your data:
+
+**Developer:** Slash-Dav Technology  
+**Email:** support@slashdav.com  
+**Response Time:** Within 48 hours  
+
+**What to Include:**
+- Clear description of your inquiry
+- App version you're using
+- Device information (if relevant)
+
+---
+
+## 20. Summary
+
+**In Simple Terms:**
+
+✅ **Your documents stay on your device** - No cloud uploads
+✅ **We show ads** - To keep the app free
+✅ **We collect minimal data** - Only what's needed for functionality
+✅ **You have full control** - Delete anytime
+✅ **We respect your privacy** - No personal data collection
+✅ **Transparent practices** - Clear about what we do
+
+**Questions?** Contact us at support@slashdav.com
+
+---
+
+## 21. Consent
+
+By using Folio, you consent to:
+- This Privacy Policy
+- Collection and use of information as described
+- Display of advertisements
+- Use of device permissions for stated purposes
+
+**You can withdraw consent by:**
+- Revoking permissions in device settings
+- Deleting app data
+- Uninstalling the app
+
+---
+
+## Acknowledgment
+
+By downloading, installing, or using Folio, you acknowledge that you have read, understood, and agree to be bound by this Privacy Policy.
+
+**Last Updated:** December 3, 2025  
+**Effective Date:** December 3, 2025  
+**Version:** 1.0
+
+---
+
+**Thank you for trusting Folio with your document management needs!**
+
+For the latest version of this Privacy Policy, please visit: [Your Website URL]
+
+---
+
+## Legal Notice
+
+This Privacy Policy is governed by the laws of Ghana. Any disputes shall be resolved in Ghanaian courts.
+
+**Copyright © 2025 Slash-Dav Technology. All rights reserved.**
